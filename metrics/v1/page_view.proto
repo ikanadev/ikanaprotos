@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+import "google/protobuf/timestamp.proto";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message PageView {
+  string id = 1;
+  string user_id = 2;
+  string url = 3;
+  google.protobuf.Timestamp created_at = 4;
+  repeated string ips = 5;
+}

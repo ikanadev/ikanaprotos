@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message Pagination {
+  int32 page = 1;
+  int32 limit = 2;
+  int32 total = 3;
+  int32 total_pages = 4;
+  bool has_next = 5;
+  bool has_prev = 6;
+  int32 next_page = 7;
+  int32 prev_page = 8;
+}

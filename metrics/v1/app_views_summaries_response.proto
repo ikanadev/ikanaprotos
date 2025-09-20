@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+import "metrics/v1/app_views_summary.proto";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+package metrics.v1;
+
+message AppViewsSummariesResponse {
+  repeated AppViewsSummary app_views_summaries = 1;
+}

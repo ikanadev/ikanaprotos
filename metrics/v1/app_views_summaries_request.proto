@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+package metrics.v1;
+
+message AppViewsSummariesRequest {}

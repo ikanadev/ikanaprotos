@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+import "metrics/v1/app_views_request.proto";
+import "metrics/v1/app_views_response.proto";
+import "metrics/v1/app_views_summaries_request.proto";
+import "metrics/v1/app_views_summaries_response.proto";
+import "metrics/v1/page_views_request.proto";
+import "metrics/v1/page_views_response.proto";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+service AppsViewSummaryService {
+  rpc AppViewsSummaries(AppViewsSummariesRequest) returns (AppViewsSummariesResponse) {}
+  rpc AppViews(AppViewsRequest) returns (AppViewsResponse) {}
+  rpc PageViews(PageViewsRequest) returns (PageViewsResponse) {}
+}

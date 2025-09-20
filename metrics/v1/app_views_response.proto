@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+import "metrics/v1/top_page_views.proto";
+import "metrics/v1/view_stats.proto";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message AppViewsResponse {
+  string app = 1;
+  ViewStats view_stats = 2;
+  repeated TopPageViews top_pages = 3;
+}

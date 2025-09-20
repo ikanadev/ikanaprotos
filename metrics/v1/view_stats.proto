@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message ViewStats {
+  int32 views = 1;
+  int32 unique_views = 2;
+  int32 last_week = 3;
+  int32 two_weeks_ago = 4;
+  int32 last_month = 5;
+  int32 two_months_ago = 6;
+}

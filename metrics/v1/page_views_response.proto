@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+import "metrics/v1/page_view.proto";
+import "metrics/v1/pagination.proto";
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message PageViewsResponse {
+  repeated PageView page_views = 1;
+  Pagination pagination = 2;
+}

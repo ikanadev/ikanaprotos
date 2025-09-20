@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package metrics.v1;
+
+option go_package = "github.com/ikanadev/ikanaapi/apps/metrics/services/metrics/v1;metrics";
+
+message PageViewsRequest {
+  string app = 1;
+  int32 page = 2;
+  int32 limit = 3;
+}
